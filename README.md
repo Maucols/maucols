@@ -1,8 +1,8 @@
-# <img src="https://raw.githubusercontent.com/Maucols/maucols/refs/heads/main/MC_Logo.png" width="56" alt="MC Logo"> Hey, I'm Mau 🤟🏾
+# <img src="https://raw.githubusercontent.com/Maucols/maucols/refs/heads/main/logo_MCT.jpg" width="56" alt="MC Logo"> Hey, I'm Mau 🤟🏾
 
 ### Full Stack Developer · Tech Explorer · Rocker 🤘🏾
 
-![MC_Banner.png](https://raw.githubusercontent.com/Maucols/maucols/refs/heads/main/MC_Banner.png)
+![MC_Banner.png](https://raw.githubusercontent.com/Maucols/maucols/refs/heads/main/Banner_MCT.png)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2878C8&width=435&lines=Building+software+by+day.;Breaking+strings+by+night.;Chasing+mountains+whenever+possible.)](https://git.io/typing-svg)
 
